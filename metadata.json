@@ -1,0 +1,5 @@
+{
+  "name": "Deadlock Simulator & Predictor",
+  "description": "A sophisticated tool that combines generative AI with process monitoring to simulate, detect, predict, and prevent deadlocks in systems involving resource allocation and circular waits.",
+  "requestFramePermissions": []
+}
